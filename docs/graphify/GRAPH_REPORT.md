@@ -1,12 +1,12 @@
-# Graph Report - localchain  (2026-11-30)
+# Graph Report - localchain  (2026-12-07)
 
 ## Corpus Check
-- 57 files · ~50,764 words
+- 57 files · ~51,010 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 2 file(s) not represented in the graph (top: (none) 1, .jsonl 1)
 
 ## Summary
-- 350 nodes · 563 edges · 23 communities (16 shown, 7 thin omitted)
+- 350 nodes · 565 edges · 23 communities (16 shown, 7 thin omitted)
 - Extraction: 89% EXTRACTED · 11% INFERRED · 0% AMBIGUOUS · INFERRED: 60 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
